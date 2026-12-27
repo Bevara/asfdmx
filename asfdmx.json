@@ -1,0 +1,54 @@
+{
+    "name": "asfdmx",
+    "version": "1.0.0",
+    "description": "ASF demultiplexer (Windows Media files)",
+    "filters": [
+        "asfdmx"
+    ],
+    "help": "This filter demultiplexes ASF, the container of Windows Media files (.wmv, .wma, .asf): VC-1, WMV 7 to 9 and MPEG-4 version 2 and 3 of Microsoft, Windows Media Audio, for the filters that decode them.",
+    "support": [
+        "video",
+        "audio"
+    ],
+    "sources": "https://github.com/Bevara/asfdmx",
+    "filter_source": {
+        "asfdmx": "dmx_asf.c"
+    },
+    "Format": [
+        "ASF",
+        "WMV",
+        "WMA"
+    ],
+    "extension": {
+        "wmv": "video",
+        "asf": "video",
+        "wm": "video",
+        "wma": "audio"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18",
+        "mm_solver_1.0.19"
+    ],
+    "patents": {
+        "status": "under-review",
+        "note": "ASF, the container of Windows Media files (Microsoft, 1997); no search of the patents still in force has been made",
+        "checked": "2026-12-27"
+    }
+}
